@@ -339,6 +339,7 @@ mirror.rackspace.com
 mirror.rain.ne.jp
 mirror.raiolanetworks.com
 mirror.retropc.se
+mirror.rosely.me
 mirror.rznet.fr
 mirror.sabay.com.kh
 mirror.safiabidi.com
@@ -410,6 +411,7 @@ mirrors.abhy.me
 mirrors.acm.wpi.edu
 mirrors.aliyun.com
 mirrors.aminvakil.com
+mirrors.arn-fai.net
 mirrors.atlas.net.co
 mirrors.bfsu.edu.cn
 mirrors.bloomu.edu
